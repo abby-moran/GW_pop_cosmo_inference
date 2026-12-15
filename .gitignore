@@ -67,4 +67,15 @@ scripts/sandbox.ipynb
 scripts/submit_run.sh
 scripts/surface_partial.json
 scripts/validate_selection.py
-
+notebook.sh~
+notebook.sh~
+scripts/pop_configs/.ipynb_checkpoints/*
+scripts/pop_configs/archive/*
+scripts/run_configs/.ipynb_checkpoints/*
+scripts/run_configs/fullcosmo_7_tests/*
+scripts/run_configs/archive/*
+scripts/run_configs/real_configs/*
+scripts/run_configs/asharp_ne.ini
+scripts/run_configs/asharp_ne_fullcosmo.ini
+scripts/priors/.ipynb_checkpoints/*
+scripts/priors/archive/*
