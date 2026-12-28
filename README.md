@@ -42,6 +42,24 @@ python run_inference_evolution.py
 
 This reads `pe_samples.h5` and `selection_samples.h5` from the working directory and writes an ArviZ netCDF output such as `test_cluster.nc`. Mock data lives in `src/data/`.
 
+### Plot the GWTC-5 population comparisons (Figures 2 and 4)
+
+From the repository root, with the four NetCDF files listed in
+`scripts/plot_gwtc5_ppds.py` under `runs/GWTC5_112/` (with spins) and
+`runs/GWTC5_95/` (without spins), run
+
+```bash
+uv run python scripts/plot_gwtc5_ppds.py --runs-dir runs --output-dir figures
+```
+
+The script looks for the GWTC-5 Default BBH PopSummary file named by
+`LVK_FILE` in `scripts/popsummary_files/`. Use `--lvk PATH` to supply it
+elsewhere. The outputs are `PPDs.pdf` and `spin_PPD.pdf`.
+
+Both figures show median rates at z = 0.2 with pointwise 90% credible
+intervals (5th–95th percentiles). The script uses the same 200 draws per
+fit as the figure notebook (seed 0) and all draws for the LVK comparison.
+
 ### Diagnosing A Finished Run
 
 ```bash
