@@ -60,6 +60,20 @@ the same findings as JSON with `--json`, and exits non-zero only on
 FAIL-level findings. See `notes/2026-08-09-run-diagnostics.md` for the
 thresholds and their provenance.
 
+### Plot the Hubble forecasts (Figure 11)
+
+From the repository root, point the script at the directory containing the
+saved `end_O5_98/` and `CE_1013/` runs:
+
+```bash
+uv run python scripts/plot_h0_combo.py --runs-dir runs --output h0_combo.pdf
+```
+
+The script reads only `posterior/h` from the five NetCDF files listed in
+`O5_RUNS` and `CE_RUNS`. The solid and translucent bars show the 16th–84th
+and 5th–95th percentile offsets from each run’s median, respectively.
+Only the CE simulation intervals are scaled from 9,000 to 300,000 events.
+
 ### Notebooks
 
 - `reproduce/Run_Inference.ipynb` contains the end-to-end inference workflow.
